@@ -1,15 +1,19 @@
-Welcome to the CsharpSandbox wiki!
-# CsharpSandbox Wiki
+# CSharpSandbox
 
-This wiki contains personal learning notes, design decisions,
-and programming concepts discovered while working on the
-CsharpSandbox and ConsoleSkillLab projects.
+CSharpSandbox is a collection of small projects and exercises used to practice and reinforce C# fundamentals and programming concepts.
 
-The purpose of this wiki is to:
-- Capture lessons learned during hands-on coding
-- Document design decisions and tradeoffs
-- Serve as a reference for future projects
+---
 
-## Pages
-- [[Learning Notes]]
-- [[Console Skill Lab]]
+## Exercises & Mini Projects
+
+- **Console Skill Lab**  
+  A collection of small C# console exercises focused on control flow, input validation, arrays, and method reuse.  
+  → [View Console Skill Lab](Console-Skill-Lab)
+
+---
+
+## Notes
+
+- **Notes**  
+  Personal reminders, learning observations, edge cases, and design reflections discovered while working through exercises.  
+  → [View Notes](Notes)
