@@ -57,8 +57,7 @@ This exercise emphasizes conditional logic, input validation, and iterative cont
 ---
 ### Program Running
 <img width="618" height="731" alt="Screenshot 2026-01-28 154535" src="https://github.com/user-attachments/assets/17c34aac-93ba-4cd9-afc4-07a0b10800d8" />
-
-
+<img width="597" height="265" alt="image" src="https://github.com/user-attachments/assets/93e787f5-a760-4531-ab8d-2f01b704716c" />
 
 ## Related Files
 - `NumbersBucketGame.cs`
