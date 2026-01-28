@@ -50,8 +50,7 @@ This exercise emphasizes conditional logic, input validation, and iterative cont
 - Reduce repeated condition checks by refactoring classification logic
 
 ---
-## Gotchas in this exercise
-## Gotchas in this Exercise
+
 ## Gotchas in this Exercise
 - The modulus (`%`) operator preserves the sign of the dividend in C#, which affects odd-number checks for negative values.
 
