@@ -1,4 +1,3 @@
-# Age Checker
 
 The Age Checker is a console exercise that calculates a user's age based on their birth year and determines eligibility for various age-restricted activities such as driving, voting, drinking, and gambling.
 
