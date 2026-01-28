@@ -11,4 +11,5 @@ The purpose of this wiki is to:
 - Serve as a reference for future projects
 
 ## Pages
+- [[Learning Notes]]
 - [[Console Skill Lab]]
