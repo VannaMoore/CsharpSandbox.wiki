@@ -19,8 +19,8 @@ These exercises are intentionally simple and iterative, designed to reinforce co
 - **[[Reverse List Print]]** – Prints array values in reverse order without modifying the array
 
 ## Supporting Components
-- **Menu System** – Centralized menu for navigating exercises
-- **Helpers Utility Class** – Shared input validation and classification methods
+- **[[Menu System]]** – Centralized menu for navigating exercises
+- **[[Helpers Utility Class]]** – Shared input validation and classification methods
 
 ## Related Wiki Pages
 - [ConsoleSkillLab – Exercises](ConsoleSkillLab-Exercises)
