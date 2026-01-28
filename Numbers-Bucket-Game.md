@@ -1,4 +1,3 @@
-# Numbers Bucket Game
 
 The Numbers Bucket Game is a console exercise focused on classifying numeric input based on sign and parity. The user enters an integer, and the program determines whether the number is positive, negative, zero, even, or odd.
 
