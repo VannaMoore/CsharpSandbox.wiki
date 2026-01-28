@@ -1,4 +1,3 @@
-# Letter Bucket Game
 
 The Letter Bucket Game is a console exercise that analyzes a user-provided string and counts the number of vowels and consonants it contains. Each character is classified as a vowel, consonant, or neither.
 
