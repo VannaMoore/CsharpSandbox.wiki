@@ -12,11 +12,11 @@ These exercises are intentionally simple and iterative, designed to reinforce co
 
 ## Exercises
 - **[[Numbers Bucket Game]]** – Classifies numbers as positive/negative and even/odd
-- **Letter Bucket Game** – Counts vowels and consonants in user input
-- **Age Checker** – Calculates age and determines eligibility rules
-- **Create a List** – Builds and prints a dynamic list from user input
-- **Sum and Average** – Calculates sum and average from numeric input
-- **Reverse List Print** – Prints array values in reverse order without modifying the array
+- **[[Letter Bucket Game]]** – Counts vowels and consonants in user input
+- **[[Age Checker]]** – Calculates age and determines eligibility rules
+- **[[Create a List]]** – Builds and prints a dynamic list from user input
+- **[[Sum and Average]]** – Calculates sum and average from numeric input
+- **[[Reverse List Print]]** – Prints array values in reverse order without modifying the array
 
 ## Supporting Components
 - **Menu System** – Centralized menu for navigating exercises
