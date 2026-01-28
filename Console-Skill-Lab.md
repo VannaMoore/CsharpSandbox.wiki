@@ -11,7 +11,7 @@ These exercises are intentionally simple and iterative, designed to reinforce co
 - Reinforce clean separation of concerns
 
 ## Exercises
-- **Numbers Bucket Game** – Classifies numbers as positive/negative and even/odd
+- **[[Numbers Bucket Game]]** – Classifies numbers as positive/negative and even/odd
 - **Letter Bucket Game** – Counts vowels and consonants in user input
 - **Age Checker** – Calculates age and determines eligibility rules
 - **Create a List** – Builds and prints a dynamic list from user input
