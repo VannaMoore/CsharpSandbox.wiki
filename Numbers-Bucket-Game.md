@@ -52,7 +52,8 @@ This exercise emphasizes conditional logic, input validation, and iterative cont
 ---
 ## Gotchas in this exercise
 ## Gotchas in this Exercise
-- In C#, the modulus (`%`) operator preserves the sign of the dividend (e.g., `-9 % 2 == -1`), so odd-number checks should use `num % 2 != 0` instead of `== 1`.
+## Gotchas in this Exercise
+- The modulus (`%`) operator preserves the sign of the dividend in C#, which affects odd-number checks for negative values.
 
 ---
 ### Program Running
